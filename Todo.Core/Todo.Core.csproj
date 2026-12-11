@@ -6,9 +6,9 @@
 		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
 		<PackageId>Todo.Core</PackageId>
 		<Version>0.1.0</Version>
-		<Authors>Alexiv</Authors>
-		<Company>io.natk</Company>
-		<Description>Simple Todo core library (for practice)</Description>
+		<Authors>DARKENIST</Authors>
+		<Company>natk</Company>
+		<Description>Simple Todo core library(practice task no.3)</Description>
 		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
 	</PropertyGroup>
 </Project>
